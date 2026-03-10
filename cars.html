@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<title>רכבי קאסטום</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<script 
+  src="https://www.paypal.com/sdk/js?client-id=BAABfEWlax_l_k_0_Mci6gDbNNF8luA1hsU0UXguAUWfTu-QDZdlK35UbabzuvejoxeJ47XjM2-WUyQf7Q&components=hosted-buttons&disable-funding=venmo&currency=ILS">
+</script>
+</head>
+
+
+
+<h1>HolyLandRP Store</h1>
+
+</header>
+
+<nav>
+<a href="pads.html">פדים</a>
+<a href="cars.html">רכבי קאסטום</a>
+<a href="weapons.html">חבילות נשקים</a>
+<a href="money.html">חבילות כסף</a>
+<a href="gangs.html">גאנגים</a>
+<a href="bans.html">אן באנים</a>
+<a href="index.html">מדיניות</a>
+</nav>
+
+<div class="container">
+
+<h1>רכבי קאסטום</h1>
+
+<div class="grid">
+
+<div class="card">
+<img src="images/car.png">
+<div class="card-body">
+<h3>רכב קאסטום רגיל</h3>
+<p>350 קמ״ש</p>
+<div class="price">40 ₪</div>
+<button onclick="buy('רכב רגיל')">קנה</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/car.png">
+<div class="card-body">
+<h3>רכב קאסטום משופר</h3>
+<p>500 קמ״ש</p>
+<div class="price">60 ₪</div>
+<button onclick="buy('רכב משופר')">קנה</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/car.png">
+<div class="card-body">
+<h3>רכב לבחירתכם</h3>
+<div class="price">79 ₪</div>
+<button onclick="buy('רכב לבחירה')">קנה</button>
+</div>
+</div>
+
+</div>
+</div>
+ <div id="paypal-container-SMZ9RLUQ3R4KN"></div>
+<script>
+  paypal.HostedButtons({
+    hostedButtonId: "SMZ9RLUQ3R4KN",
+  }).render("#paypal-container-SMZ9RLUQ3R4KN")
+</script>
+    <header class="top-header">
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<title>חבילות כסף</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<script 
+  src="https://www.paypal.com/sdk/js?client-id=BAABfEWlax_l_k_0_Mci6gDbNNF8luA1hsU0UXguAUWfTu-QDZdlK35UbabzuvejoxeJ47XjM2-WUyQf7Q&components=hosted-buttons&disable-funding=venmo&currency=ILS">
+</script>
+</head>
+
+</body>
+<img src="images/HolyLandRP.png" class="logo">
+
+<h1>HolyLandRP Store</h1>
+
+</header>
+
+<nav>
+<a href="pads.html">פדים</a>
+<a href="cars.html">רכבי קאסטום</a>
+<a href="weapons.html">חבילות נשקים</a>
+<a href="money.html">חבילות כסף</a>
+<a href="gangs.html">גאנגים</a>
+<a href="bans.html">אן באנים</a>
+<a href="index.html">מדיניות</a>
+</nav>
+
+<div class="container">
+
+<h1>חבילות כסף</h1>
+
+<div class="grid">
+
+<div class="card">
+<img src="images/money.png">
+<div class="card-body">
+<h3>1,500,000 ₪ בשרת</h3>
+<div class="price">3 ₪</div>
+<button onclick="buy('1.5 מיליון')">קנה</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/money.png">
+<div class="card-body">
+<h3>3,000,000 ₪</h3>
+<div class="price">6 ₪</div>
+<button onclick="buy('3 מיליון')">קנה</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/money.png">
+<div class="card-body">
+<h3>5,000,000 ₪</h3>
+<div class="price">8 ₪</div>
+<button onclick="buy('5 מיליון')">קנה</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/money.png">
+<div class="card-body">
+<h3>הדיל המשתלם</h3>
+<p>30,000,000 ₪ + בית + רכב קאסטום</p>
+<div class="price">65 ₪</div>
+<button onclick="buy('דיל המשתלם')">קנה</button>
+</div>
+</div>
+
+</div>
+</div>
+ <div id="paypal-container-SMZ9RLUQ3R4KN"></div>
+<script>
+  paypal.HostedButtons({
+    hostedButtonId: "SMZ9RLUQ3R4KN",
+  }).render("#paypal-container-SMZ9RLUQ3R4KN")
+</script>
+    <header class="top-header">
+</body>
+</html>

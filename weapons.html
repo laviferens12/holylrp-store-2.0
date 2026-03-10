@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<title>חבילות נשקים</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<script 
+  src="https://www.paypal.com/sdk/js?client-id=BAABfEWlax_l_k_0_Mci6gDbNNF8luA1hsU0UXguAUWfTu-QDZdlK35UbabzuvejoxeJ47XjM2-WUyQf7Q&components=hosted-buttons&disable-funding=venmo&currency=ILS">
+</script>
+</head>
+
+<body>
+  <img src="images/HolyLandRP.png" class="logo">
+
+
+
+
+<h1>HolyLandRP Store</h1>
+
+</header>
+
+<nav>
+<a href="pads.html">פדים</a>
+<a href="cars.html">רכבי קאסטום</a>
+<a href="weapons.html">חבילות נשקים</a>
+<a href="money.html">חבילות כסף</a>
+<a href="gangs.html">גאנגים</a>
+<a href="bans.html">אן באנים</a>
+<a href="index.html">מדיניות</a>
+</nav>
+
+<div class="container">
+
+<h1>חבילות נשקים</h1>
+
+<div class="grid">
+
+<div class="card">
+<img src="images/guns.png">
+<div class="card-body">
+<h3>10 פיסטולים + 10 ספיישלים</h3>
+<div class="price">30 ₪</div>
+<button onclick="buy('חבילת נשקים קטנה')">קנה</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/guns.png">
+<div class="card-body">
+<h3>15 פיסטולים + 15 ספיישלים</h3>
+<div class="price">45 ₪</div>
+<button onclick="buy('חבילת נשקים בינונית')">קנה</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/guns.png">
+<div class="card-body">
+<h3>חבילת נשקים גדולה</h3>
+<p>45 ספיישלים + 45 פיסטולים</p>
+<div class="price">100 ₪</div>
+<button onclick="buy('חבילת נשקים גדולה')">קנה</button>
+</div>
+</div>
+
+</div>
+</div>
+
+ <div id="paypal-container-SMZ9RLUQ3R4KN"></div>
+<script>
+  paypal.HostedButtons({
+    hostedButtonId: "SMZ9RLUQ3R4KN",
+  }).render("#paypal-container-SMZ9RLUQ3R4KN")
+</script>
+    <header class="top-header">
+      
+</body>
+</html>
